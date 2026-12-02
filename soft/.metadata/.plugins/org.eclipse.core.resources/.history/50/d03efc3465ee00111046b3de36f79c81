@@ -1,0 +1,65 @@
+
+
+#include <stdio.h>
+
+#include <unistd.h> // for usleep
+#include "system.h"
+#include "altera_avalon_pio_regs.h"
+#include "altera_avalon_i2c.h"
+
+// macro à utiliser : IOWR_ALTERA_AVALON_PIO_DATA(base,data) => permet d'écrire
+// Adresse PIO (base) : PIO_0_BASE 0x30040 (n° de l'emplacement sur le bus du processeur)
+// usleep() : delay
+
+
+/*   ---  MAIN  ---   */
+
+int main (void)
+{
+	//printf("Hello, world!\n");
+
+	// chenillard();
+
+
+
+}
+
+/*   CHENILLARD   */
+
+void chenillard(void){
+
+	int w = 0;
+		useconds_t usec = 100000;
+
+		while (1){
+			/* Montée */
+			for (int i = 0; i < 10; i ++)
+			{
+				w = 2*w + 1; // Data pour l'allumage des LEDs
+
+				IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE, w); // prend des valeurs 2^n - 1 pour allumer les LEDs
+				usleep(usec);
+
+				if (i == 9){
+
+					/*  Descente  */
+					for (int i = 0; i < 10; i ++)
+					{
+						w = w - (2*w - 1); // Data pour l'allumage des LEDs
+
+						IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE, w); // prend des valeurs 2^n - 1 pour allumer les LEDs
+						usleep(usec);
+
+					}
+				}
+			}
+		}
+	}
+
+
+/*   NIVEAU A BULLES   */
+
+
+
+
+

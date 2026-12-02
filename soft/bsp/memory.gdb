@@ -1,9 +1,9 @@
 # memory.gdb - GDB memory region definitions
 #
 # Machine generated for CPU 'intel_niosv_m_0' in SOPC Builder design 'nios'
-# SOPC Builder design path: K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/spoc/nios.sopcinfo
+# SOPC Builder design path: ../../sopc/nios.sopcinfo
 #
-# Generated: Mon Nov 30 11:21:16 CET 2026
+# Generated: Wed Dec 02 16:02:15 CET 2026
 
 # DO NOT MODIFY THIS FILE
 #

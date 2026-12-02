@@ -1,0 +1,1051 @@
+17:07:09 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 96%] Built target app.elf
+[ 97%] Built target create-objdump
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Built target create-hex
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.58 KB - Program size (code + initialized data).
+ * 11.14 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+17:07:11 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 96%] Built target app.elf
+[ 97%] Built target create-objdump
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Built target create-hex
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.58 KB - Program size (code + initialized data).
+ * 11.14 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+17:07:12 **** Clean-only build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+17:07:12 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  2%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  3%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/machine_trap.S.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[  9%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_close.c.obj
+[ 10%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 12%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 12%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 13%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev.c.obj
+[ 15%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 16%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 17%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 18%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 19%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 20%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 21%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 22%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_env_lock.c.obj
+[ 23%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_errno.c.obj
+[ 24%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_environ.c.obj
+[ 25%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_execve.c.obj
+[ 27%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 27%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_exit.c.obj
+[ 29%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 30%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 31%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 32%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 33%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 34%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fork.c.obj
+[ 35%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 36%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 37%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 38%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 39%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 44%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 44%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic.c.obj
+[ 44%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 44%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 45%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 46%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 47%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 48%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_main.c.obj
+[ 49%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 50%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_load.c.obj
+[ 51%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 52%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 53%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_link.c.obj
+[ 54%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 56%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 56%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_malloc_lock.c.obj
+[ 58%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_kill.c.obj
+[ 59%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 60%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_printf.c.obj
+[ 61%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 62%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_read.c.obj
+[ 63%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_open.c.obj
+[ 64%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 65%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 66%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 67%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 68%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tick.c.obj
+[ 69%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_settod.c.obj
+[ 70%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 74%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj
+[ 74%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_times.c.obj
+[ 75%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 72%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_rename.c.obj
+[ 76%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 77%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_stat.c.obj
+[ 78%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 79%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+[ 80%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 81%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 82%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 86%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 83%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_write.c.obj
+[ 86%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 88%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_wait.c.obj
+[ 90%] Building C object CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+[ 90%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 91%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 87%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 92%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 93%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 94%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
+[ 95%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 96%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 98%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 98%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[100%] Linking C static library libhal2_bsp.a
+[100%] Built target hal2_bsp
+17:11:03 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 95%] Building C object CMakeFiles/app.elf.dir/main.c.obj
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'main':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: warning: implicit declaration of function 'light' [-Wimplicit-function-declaration]
+   25 |         light(4);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:27:9: warning: implicit declaration of function 'test_inc' [-Wimplicit-function-declaration]
+   27 |         test_inc();
+      |         ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'get_vitesse':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:83:17: warning: implicit declaration of function 'abs' [-Wimplicit-function-declaration]
+   83 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                 ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:11:1: note: include '<stdlib.h>' or provide a declaration of 'abs'
+   10 | #include <math.h>
+  +++ |+#include <stdlib.h>
+   11 | 
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:83:21: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   83 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                     ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:83:26: warning: comparison of constant '20' with boolean expression is always true [-Wbool-compare]
+   83 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                          ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:83:15: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   83 |         if ( 5< abs(inc) <= 20){V=1;}
+      |              ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   84 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:27: warning: comparison of constant '40' with boolean expression is always true [-Wbool-compare]
+   84 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   84 |         if ( 20< abs(inc) <= 40){V=2;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   85 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:27: warning: comparison of constant '60' with boolean expression is always true [-Wbool-compare]
+   85 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   85 |         if ( 40< abs(inc) <= 60){V=3;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   86 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:27: warning: comparison of constant '80' with boolean expression is always true [-Wbool-compare]
+   86 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   86 |         if ( 60< abs(inc) <= 80){V=4;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   87 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:27: warning: comparison of constant '90' with boolean expression is always true [-Wbool-compare]
+   87 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   87 |         if ( 80< abs(inc) <= 90){V=5;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:20: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   88 |         if (0< abs(inc) <= 5){V=0;}
+      |                    ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:25: warning: comparison of constant '5' with boolean expression is always true [-Wbool-compare]
+   88 |         if (0< abs(inc) <= 5){V=0;}
+      |                         ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:14: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   88 |         if (0< abs(inc) <= 5){V=0;}
+      |             ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:92:6: warning: conflicting types for 'light'; have 'void(int)'
+   92 | void light(int n){
+      |      ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: note: previous implicit declaration of 'light' with type 'void(int)'
+   25 |         light(4);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'light':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:93:15: warning: suggest parentheses around arithmetic in operand of '^' [-Wparentheses]
+   93 |   int w = 2^n + 1;
+      |             ~~^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:121:6: warning: conflicting types for 'test_inc'; have 'void()'
+  121 | void test_inc(){
+      |      ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:27:9: note: previous implicit declaration of 'test_inc' with type 'void()'
+   27 |         test_inc();
+      |         ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'test_inc':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:125:15: warning: variable 'inc' set but not used [-Wunused-but-set-variable]
+  125 |         float inc;
+      |               ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:127:13: warning: 'txbuffer' may be used uninitialized [-Wmaybe-uninitialized]
+  127 |             alt_avalon_i2c_master_tx_rx(&i2c_dev, txbuffer, 1, rxbuffer, 6, ALT_AVALON_I2C_NO_INTERRUPTS);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:8:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:795:28: note: by argument 2 of type 'const alt_u8 *' {aka 'const unsigned char *'} to 'alt_avalon_i2c_master_tx_rx' declared here
+  795 | ALT_AVALON_I2C_STATUS_CODE alt_avalon_i2c_master_tx_rx(ALT_AVALON_I2C_DEV_t *i2c_dev,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:123:17: note: 'txbuffer' declared here
+  123 |         uint8_t txbuffer[6];
+      |                 ^~~~~~~~
+[ 96%] Linking C executable app.elf
+[ 96%] Built target app.elf
+[ 97%] Creating app.elf.objdump.
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Creating onchip_memory2_0.hex.
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.58 KB - Program size (code + initialized data).
+ * 11.14 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-hex
+[100%] Built target create-objdump
+17:11:04 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target hal2_bsp
+17:20:42 **** Clean-only build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+17:20:42 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  2%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  3%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/machine_trap.S.obj
+[  8%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[  8%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[  9%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_close.c.obj
+[ 10%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 11%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 12%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 13%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev.c.obj
+[ 14%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 15%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 17%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 17%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 18%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 19%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 20%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 21%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_env_lock.c.obj
+[ 22%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_execve.c.obj
+[ 23%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_errno.c.obj
+[ 24%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_environ.c.obj
+[ 25%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_exit.c.obj
+[ 26%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 27%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 28%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 30%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 30%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 31%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 32%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fork.c.obj
+[ 33%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 34%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 35%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 36%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 37%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 39%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic.c.obj
+[ 39%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 40%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 41%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 42%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 43%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 44%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 45%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 46%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 47%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_kill.c.obj
+[ 48%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 50%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_link.c.obj
+[ 51%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 52%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_load.c.obj
+[ 53%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 54%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 55%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 56%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_printf.c.obj
+[ 57%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_open.c.obj
+[ 58%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 59%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_main.c.obj
+[ 60%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_malloc_lock.c.obj
+[ 61%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 62%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_read.c.obj
+[ 63%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 64%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 65%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_settod.c.obj
+[ 66%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_tick.c.obj
+[ 67%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 68%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 69%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_rename.c.obj
+[ 70%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj
+[ 71%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_stat.c.obj
+[ 72%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 73%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_wait.c.obj
+[ 74%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 75%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 76%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 78%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 78%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 80%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 80%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 81%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_write.c.obj
+[ 82%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 83%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 84%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_times.c.obj
+[ 85%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+[ 86%] Building C object bsp/CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+[ 87%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 88%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 89%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 90%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 91%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 92%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
+[ 93%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 94%] Linking C static library libhal2_bsp.a
+[ 94%] Built target hal2_bsp
+[ 95%] Building C object CMakeFiles/app.elf.dir/main.c.obj
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'main':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:29:9: warning: implicit declaration of function 'bubulle' [-Wimplicit-function-declaration]
+   29 |         bubulle();
+      |         ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'get_vitesse':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:17: warning: implicit declaration of function 'abs' [-Wimplicit-function-declaration]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                 ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:11:1: note: include '<stdlib.h>' or provide a declaration of 'abs'
+   10 | #include <math.h>
+  +++ |+#include <stdlib.h>
+   11 | 
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:21: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                     ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:26: warning: comparison of constant '20' with boolean expression is always true [-Wbool-compare]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                          ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:15: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |              ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:27: warning: comparison of constant '40' with boolean expression is always true [-Wbool-compare]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:27: warning: comparison of constant '60' with boolean expression is always true [-Wbool-compare]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:27: warning: comparison of constant '80' with boolean expression is always true [-Wbool-compare]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:27: warning: comparison of constant '90' with boolean expression is always true [-Wbool-compare]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:20: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                    ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:25: warning: comparison of constant '5' with boolean expression is always true [-Wbool-compare]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                         ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:14: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |             ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:97:6: warning: conflicting types for 'bubulle'; have 'void()'
+   97 | void bubulle(){
+      |      ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:29:9: note: previous implicit declaration of 'bubulle' with type 'void()'
+   29 |         bubulle();
+      |         ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'bubulle':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:107:19: warning: variable 'z' set but not used [-Wunused-but-set-variable]
+  107 |     int16_t x, y, z;
+      |                   ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:107:16: warning: variable 'y' set but not used [-Wunused-but-set-variable]
+  107 |     int16_t x, y, z;
+      |                ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:107:13: warning: variable 'x' set but not used [-Wunused-but-set-variable]
+  107 |     int16_t x, y, z;
+      |             ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:122:1: warning: return type defaults to 'int' [-Wimplicit-int]
+  122 | test_inc(){
+      | ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'test_inc':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:126:15: warning: variable 'inc' set but not used [-Wunused-but-set-variable]
+  126 |         float inc;
+      |               ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:134:1: warning: control reaches end of non-void function [-Wreturn-type]
+  134 | }
+      | ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:127:13: warning: 'txbuffer' may be used uninitialized [-Wmaybe-uninitialized]
+  127 |             alt_avalon_i2c_master_tx_rx(&i2c_dev, txbuffer, 1, rxbuffer, 6, ALT_AVALON_I2C_NO_INTERRUPTS);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:8:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:795:28: note: by argument 2 of type 'const alt_u8 *' {aka 'const unsigned char *'} to 'alt_avalon_i2c_master_tx_rx' declared here
+  795 | ALT_AVALON_I2C_STATUS_CODE alt_avalon_i2c_master_tx_rx(ALT_AVALON_I2C_DEV_t *i2c_dev,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:124:17: note: 'txbuffer' declared here
+  124 |         uint8_t txbuffer[6];
+      |                 ^~~~~~~~
+[ 96%] Linking C executable app.elf
+[ 96%] Built target app.elf
+[ 97%] Creating app.elf.objdump.
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Creating onchip_memory2_0.hex.
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.52 KB - Program size (code + initialized data).
+ * 11.19 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-hex
+[100%] Built target create-objdump
+17:20:46 **** Clean-only build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+17:20:46 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  2%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  3%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/machine_trap.S.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[  9%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_close.c.obj
+[ 10%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 11%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 12%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 13%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev.c.obj
+[ 16%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 16%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 17%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 18%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 19%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 20%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 21%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_env_lock.c.obj
+[ 22%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 23%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_environ.c.obj
+[ 24%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_errno.c.obj
+[ 26%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_exit.c.obj
+[ 26%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_execve.c.obj
+[ 27%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 30%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 30%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 31%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 32%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 33%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fork.c.obj
+[ 34%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 35%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 36%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 37%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 38%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 39%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 40%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 41%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 43%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic.c.obj
+[ 45%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 45%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 46%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 47%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 48%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 49%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 50%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_link.c.obj
+[ 51%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 53%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 53%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_load.c.obj
+[ 54%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 55%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_kill.c.obj
+[ 56%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 59%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_main.c.obj
+[ 58%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_open.c.obj
+[ 60%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_read.c.obj
+[ 61%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 62%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_malloc_lock.c.obj
+[ 63%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 65%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_printf.c.obj
+[ 65%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 66%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 67%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_times.c.obj
+[ 68%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 69%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 70%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 72%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tick.c.obj
+[ 73%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_rename.c.obj
+[ 74%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_settod.c.obj
+[ 75%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_stat.c.obj
+[ 76%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_wait.c.obj
+[ 77%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 78%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj
+[ 80%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 80%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 81%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 82%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 83%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 86%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 86%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+[ 88%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 88%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 89%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 90%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 91%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_write.c.obj
+[ 92%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 93%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 94%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
+[ 95%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 96%] Building C object CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+[ 97%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 98%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[100%] Linking C static library libhal2_bsp.a
+[100%] Built target hal2_bsp
+17:26:48 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 95%] Building C object CMakeFiles/app.elf.dir/main.c.obj
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'main':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: warning: implicit declaration of function 'light' [-Wimplicit-function-declaration]
+   25 |         light(7);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:29:9: warning: implicit declaration of function 'bubulle' [-Wimplicit-function-declaration]
+   29 |         bubulle();
+      |         ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'get_vitesse':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:17: warning: implicit declaration of function 'abs' [-Wimplicit-function-declaration]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                 ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:11:1: note: include '<stdlib.h>' or provide a declaration of 'abs'
+   10 | #include <math.h>
+  +++ |+#include <stdlib.h>
+   11 | 
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:21: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                     ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:26: warning: comparison of constant '20' with boolean expression is always true [-Wbool-compare]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                          ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:15: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |              ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:27: warning: comparison of constant '40' with boolean expression is always true [-Wbool-compare]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:27: warning: comparison of constant '60' with boolean expression is always true [-Wbool-compare]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:27: warning: comparison of constant '80' with boolean expression is always true [-Wbool-compare]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:27: warning: comparison of constant '90' with boolean expression is always true [-Wbool-compare]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:20: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                    ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:25: warning: comparison of constant '5' with boolean expression is always true [-Wbool-compare]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                         ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:14: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |             ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:93:6: warning: conflicting types for 'light'; have 'void(int)'
+   93 | void light(int n){
+      |      ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: note: previous implicit declaration of 'light' with type 'void(int)'
+   25 |         light(7);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:97:6: warning: conflicting types for 'bubulle'; have 'void()'
+   97 | void bubulle(){
+      |      ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:29:9: note: previous implicit declaration of 'bubulle' with type 'void()'
+   29 |         bubulle();
+      |         ^~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'bubulle':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:19: warning: variable 'z' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |                   ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:16: warning: variable 'y' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |                ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:13: warning: variable 'x' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |             ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:124:1: warning: return type defaults to 'int' [-Wimplicit-int]
+  124 | test_inc(){
+      | ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'test_inc':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:128:15: warning: variable 'inc' set but not used [-Wunused-but-set-variable]
+  128 |         float inc;
+      |               ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:136:1: warning: control reaches end of non-void function [-Wreturn-type]
+  136 | }
+      | ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:129:13: warning: 'txbuffer' may be used uninitialized [-Wmaybe-uninitialized]
+  129 |             alt_avalon_i2c_master_tx_rx(&i2c_dev, txbuffer, 1, rxbuffer, 6, ALT_AVALON_I2C_NO_INTERRUPTS);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:8:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:795:28: note: by argument 2 of type 'const alt_u8 *' {aka 'const unsigned char *'} to 'alt_avalon_i2c_master_tx_rx' declared here
+  795 | ALT_AVALON_I2C_STATUS_CODE alt_avalon_i2c_master_tx_rx(ALT_AVALON_I2C_DEV_t *i2c_dev,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:126:17: note: 'txbuffer' declared here
+  126 |         uint8_t txbuffer[6];
+      |                 ^~~~~~~~
+[ 96%] Linking C executable app.elf
+[ 96%] Built target app.elf
+[ 97%] Creating app.elf.objdump.
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Creating onchip_memory2_0.hex.
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.53 KB - Program size (code + initialized data).
+ * 11.19 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-hex
+[100%] Built target create-objdump
+17:26:49 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target hal2_bsp
+17:27:49 **** Clean-only build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+17:27:49 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  2%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  3%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/machine_trap.S.obj
+[  7%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[  8%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[  9%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_close.c.obj
+[ 10%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 11%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 12%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 13%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 14%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 15%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 17%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev.c.obj
+[ 17%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 18%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 19%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_env_lock.c.obj
+[ 20%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 21%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 22%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_environ.c.obj
+[ 23%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_errno.c.obj
+[ 24%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 25%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_execve.c.obj
+[ 26%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_exit.c.obj
+[ 27%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 28%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 29%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 30%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 31%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fork.c.obj
+[ 32%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 33%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 34%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 35%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 36%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 38%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 39%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic.c.obj
+[ 38%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 40%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 41%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 42%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 43%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 44%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_link.c.obj
+[ 45%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 46%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 47%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 48%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 50%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_printf.c.obj
+[ 51%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 52%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_load.c.obj
+[ 53%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 55%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 57%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_open.c.obj
+[ 57%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 54%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 58%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_malloc_lock.c.obj
+[ 59%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_main.c.obj
+[ 61%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_kill.c.obj
+[ 62%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_read.c.obj
+[ 62%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 63%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_rename.c.obj
+[ 65%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 65%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 66%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 67%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 68%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_settod.c.obj
+[ 69%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_stat.c.obj
+[ 70%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_tick.c.obj
+[ 71%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 72%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 73%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 74%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 76%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_wait.c.obj
+[ 77%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_times.c.obj
+[ 75%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 79%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 78%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+[ 80%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 81%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj
+[ 82%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 83%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 84%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 86%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
+[ 86%] Building C object bsp/CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+[ 87%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 88%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 89%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_write.c.obj
+[ 90%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 92%] Building C object bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 91%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 93%] Building C object bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 94%] Linking C static library libhal2_bsp.a
+[ 94%] Built target hal2_bsp
+[ 95%] Building C object CMakeFiles/app.elf.dir/main.c.obj
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'main':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: warning: implicit declaration of function 'light' [-Wimplicit-function-declaration]
+   25 |         light(7);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'get_vitesse':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:17: warning: implicit declaration of function 'abs' [-Wimplicit-function-declaration]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                 ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:11:1: note: include '<stdlib.h>' or provide a declaration of 'abs'
+   10 | #include <math.h>
+  +++ |+#include <stdlib.h>
+   11 | 
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:21: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                     ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:26: warning: comparison of constant '20' with boolean expression is always true [-Wbool-compare]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |                          ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:84:15: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   84 |         if ( 5< abs(inc) <= 20){V=1;}
+      |              ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:27: warning: comparison of constant '40' with boolean expression is always true [-Wbool-compare]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:85:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   85 |         if ( 20< abs(inc) <= 40){V=2;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:27: warning: comparison of constant '60' with boolean expression is always true [-Wbool-compare]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:86:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   86 |         if ( 40< abs(inc) <= 60){V=3;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:27: warning: comparison of constant '80' with boolean expression is always true [-Wbool-compare]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:87:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   87 |         if ( 60< abs(inc) <= 80){V=4;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:22: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                      ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:27: warning: comparison of constant '90' with boolean expression is always true [-Wbool-compare]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |                           ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:88:16: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   88 |         if ( 80< abs(inc) <= 90){V=5;}
+      |              ~~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:20: warning: 'abs' argument 1 promotes to 'double' where 'int' is expected in a call to built-in function declared without prototype [-Wbuiltin-declaration-mismatch]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                    ^~~
+<built-in>: note: built-in 'abs' declared here
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:25: warning: comparison of constant '5' with boolean expression is always true [-Wbool-compare]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |                         ^~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:89:14: warning: comparisons like 'X<=Y<=Z' do not have their mathematical meaning [-Wparentheses]
+   89 |         if (0< abs(inc) <= 5){V=0;}
+      |             ~^~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:93:6: warning: conflicting types for 'light'; have 'void(int)'
+   93 | void light(int n){
+      |      ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:25:9: note: previous implicit declaration of 'light' with type 'void(int)'
+   25 |         light(7);
+      |         ^~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'bubulle':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:19: warning: variable 'z' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |                   ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:16: warning: variable 'y' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |                ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:109:13: warning: variable 'x' set but not used [-Wunused-but-set-variable]
+  109 |     int16_t x, y, z;
+      |             ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: At top level:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:124:1: warning: return type defaults to 'int' [-Wimplicit-int]
+  124 | test_inc(){
+      | ^~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c: In function 'test_inc':
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:128:15: warning: variable 'inc' set but not used [-Wunused-but-set-variable]
+  128 |         float inc;
+      |               ^~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:136:1: warning: control reaches end of non-void function [-Wreturn-type]
+  136 | }
+      | ^
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:129:13: warning: 'txbuffer' may be used uninitialized [-Wmaybe-uninitialized]
+  129 |             alt_avalon_i2c_master_tx_rx(&i2c_dev, txbuffer, 1, rxbuffer, 6, ALT_AVALON_I2C_NO_INTERRUPTS);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:8:
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:795:28: note: by argument 2 of type 'const alt_u8 *' {aka 'const unsigned char *'} to 'alt_avalon_i2c_master_tx_rx' declared here
+  795 | ALT_AVALON_I2C_STATUS_CODE alt_avalon_i2c_master_tx_rx(ALT_AVALON_I2C_DEV_t *i2c_dev,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/app/main.c:126:17: note: 'txbuffer' declared here
+  126 |         uint8_t txbuffer[6];
+      |                 ^~~~~~~~
+[ 96%] Linking C executable app.elf
+[ 96%] Built target app.elf
+[ 97%] Creating app.elf.objdump.
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Creating onchip_memory2_0.hex.
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.52 KB - Program size (code + initialized data).
+ * 11.19 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+17:27:57 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 96%] Built target app.elf
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[ 98%] Built target create-objdump
+[100%] Built target create-hex
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.52 KB - Program size (code + initialized data).
+ * 11.19 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+17:27:58 **** Clean-only build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+17:27:58 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  2%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  2%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  3%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object CMakeFiles/hal2_bsp.dir/HAL/src/machine_trap.S.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[  8%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[  9%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_close.c.obj
+[ 10%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 11%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 12%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 13%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 15%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dev.c.obj
+[ 16%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 17%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 18%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 19%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 20%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 21%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 22%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_env_lock.c.obj
+[ 23%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_environ.c.obj
+[ 24%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_errno.c.obj
+[ 26%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_exit.c.obj
+[ 26%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_execve.c.obj
+[ 27%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 29%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 31%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 31%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 32%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 33%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 34%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 35%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 36%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 39%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_fork.c.obj
+[ 39%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 39%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 40%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 41%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 43%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 45%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 45%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 46%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 47%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 48%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_iic.c.obj
+[ 49%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 50%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_kill.c.obj
+[ 51%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 52%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 53%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_load.c.obj
+[ 54%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 55%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_link.c.obj
+[ 56%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 58%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_main.c.obj
+[ 59%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_malloc_lock.c.obj
+[ 60%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 63%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_printf.c.obj
+[ 63%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 61%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 64%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_open.c.obj
+[ 65%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 67%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_read.c.obj
+[ 67%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 68%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 69%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 70%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tick.c.obj
+[ 72%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_times.c.obj
+[ 73%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_settod.c.obj
+[ 74%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_rename.c.obj
+[ 75%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 77%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 77%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_stat.c.obj
+[ 78%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 79%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 80%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 81%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_write.c.obj
+[ 82%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_wait.c.obj
+[ 83%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_tls.c.obj
+[ 84%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 86%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 88%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 88%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+[ 90%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
+[ 90%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 91%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 92%] Building C object CMakeFiles/hal2_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 93%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 94%] Building C object CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+[ 95%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 96%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 97%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 98%] Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[100%] Linking C static library libhal2_bsp.a
+[100%] Built target hal2_bsp
+17:29:04 **** Incremental Build of configuration Default for project app ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 96%] Built target app.elf
+[ 97%] Built target create-objdump
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Built target create-hex
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 110.52 KB - Program size (code + initialized data).
+ * 11.19 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+17:29:05 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target hal2_bsp

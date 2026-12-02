@@ -1,0 +1,6 @@
+17:29:05 **** Incremental Build of configuration Default for project bsp ****
+"C:\\Apps\\Quartus\\Installer\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target hal2_bsp
+
+17:29:05 Build Finished. 0 errors, 0 warnings. (took 351ms)
+

@@ -1,0 +1,20 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj: \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/src/alt_busy_sleep.c \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/limits.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/syslimits.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/limits.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/syslimits.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/system.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/linker.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_timestamp.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/intel_niosv.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/io.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h

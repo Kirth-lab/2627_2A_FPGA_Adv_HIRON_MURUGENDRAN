@@ -1,0 +1,21 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj: \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/src/intel_fpga_platform_api_niosv.c \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform_api.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_api_niosv.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/system.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/linker.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdarg.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdbool.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_msg.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_niosv.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_dfl.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_inf.h

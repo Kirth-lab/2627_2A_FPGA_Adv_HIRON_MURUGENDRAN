@@ -1,0 +1,29 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_usleep.c.obj: \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/src/alt_usleep.c \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/unistd.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/unistd.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/endian.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_endian.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/select.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_sigset.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_timeval.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/timespec.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_timespec.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_pthreadtypes.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/sched.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/types.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/os/alt_syscall.h

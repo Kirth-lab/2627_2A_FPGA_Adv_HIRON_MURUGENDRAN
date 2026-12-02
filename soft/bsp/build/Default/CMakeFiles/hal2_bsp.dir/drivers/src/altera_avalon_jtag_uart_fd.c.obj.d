@@ -1,0 +1,19 @@
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_dev.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/system.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/linker.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/priv/alt_dev_llist.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart.h \
+ C:/Apps/Quartus/Installer/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_alarm.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/priv/alt_alarm.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/sys/alt_warning.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/os/alt_hooks.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/priv/alt_no_error.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/HAL/inc/os/alt_flag.h \
+ K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h

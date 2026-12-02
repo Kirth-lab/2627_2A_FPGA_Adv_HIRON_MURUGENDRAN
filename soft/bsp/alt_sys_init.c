@@ -2,9 +2,9 @@
  * alt_sys_init.c - HAL initialization source
  *
  * Machine generated for CPU 'intel_niosv_m_0' in SOPC Builder design 'nios'
- * SOPC Builder design path: K:/COURS_/2A/S7/FPGA_AVANCE_/TP/tp_nios_v/spoc/nios.sopcinfo
+ * SOPC Builder design path: ../../sopc/nios.sopcinfo
  *
- * Generated: Mon Nov 30 11:21:16 CET 2026
+ * Generated: Wed Dec 02 16:02:15 CET 2026
  */
 
 /*
@@ -59,6 +59,7 @@
  */
 
 #include "intel_niosv_m_irq.h"
+#include "altera_avalon_i2c.h"
 #include "altera_avalon_jtag_uart.h"
 #include "intel_niosv_m.h"
 
@@ -67,6 +68,7 @@
  */
 
 INTEL_NIOSV_M_IRQ_INSTANCE ( INTEL_NIOSV_M_0, intel_niosv_m_0);
+ALTERA_AVALON_I2C_INSTANCE ( I2C_0, i2c_0);
 ALTERA_AVALON_JTAG_UART_INSTANCE ( JTAG_UART_0, jtag_uart_0);
 INTEL_NIOSV_M_INSTANCE ( INTEL_NIOSV_M_0, intel_niosv_m_0);
 
@@ -91,6 +93,7 @@ void alt_irq_init ( const void* base )
 
 void alt_sys_init( void )
 {
+    ALTERA_AVALON_I2C_INIT ( I2C_0, i2c_0);
     ALTERA_AVALON_JTAG_UART_INIT ( JTAG_UART_0, jtag_uart_0);
     INTEL_NIOSV_M_INIT ( INTEL_NIOSV_M_0, intel_niosv_m_0);
 }
